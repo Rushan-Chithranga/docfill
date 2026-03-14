@@ -1,0 +1,56 @@
+HOW TO CREATE A WORD TEMPLATE
+===============================
+
+Your Word (.docx) template can use the following placeholders.
+DocFill replaces them automatically with data from each Excel row.
+
+PATIENT IDENTITY
+----------------
+{{patientId}}       → Patient ID
+{{firstName}}       → First name
+{{lastName}}        → Last name
+{{fullName}}        → First + Last name combined
+{{dateOfBirth}}     → Date of birth  (also: {{dob}})
+{{gender}}          → Gender
+{{nationalId}}      → National ID number
+
+CONTACT
+-------
+{{phone}}           → Phone number
+{{email}}           → Email address
+{{address}}         → Street address
+{{city}}            → City
+
+MEDICAL
+-------
+{{diagnosis}}       → Diagnosis / condition
+{{doctorName}}      → Attending doctor
+{{visitDate}}       → Visit / appointment date
+{{prescription}}    → Medications / prescription
+{{bloodType}}       → Blood type
+{{allergies}}       → Known allergies
+{{notes}}           → Clinical notes
+
+ADMINISTRATIVE
+--------------
+{{insuranceNumber}} → Insurance policy number
+{{department}}      → Hospital department / ward
+
+
+EXAMPLE USAGE IN YOUR TEMPLATE
+--------------------------------
+
+    Patient Name:    {{fullName}}
+    Date of Birth:   {{dateOfBirth}}
+    Doctor:          {{doctorName}}
+    Visit Date:      {{visitDate}}
+    Diagnosis:       {{diagnosis}}
+    Prescription:    {{prescription}}
+
+
+TIPS
+----
+- Placeholders are case-insensitive: {{FullName}} and {{fullname}} both work.
+- You can use placeholders inside tables, headers, footers, and text boxes.
+- Any placeholder with no matching Excel data will be replaced with an empty string.
+- If no template is uploaded, DocFill generates a default patient intake form.
